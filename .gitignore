@@ -1,0 +1,12 @@
+.env
+*.env
+!example.env
+*.log
+*.pcap*
+*.pem
+*.key
+*.tar.gz
+*.zip
+__pycache__/
+.vscode/
+.idea/

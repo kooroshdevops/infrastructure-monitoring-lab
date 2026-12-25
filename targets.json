@@ -1,0 +1,3 @@
+[
+  {"targets": ["simulator:9100"], "labels": {"environment": "synthetic-lab"}}
+]
